@@ -51,9 +51,9 @@
 
 安装时 `apt` 会处理程序声明的系统依赖，包括 Python、GTK、libVLC、FFmpeg 和 yt-dlp；Node.js 是推荐依赖，部分 YouTube 解析需要兼容的 JavaScript 运行时。依赖用途、安装方式、版本注意事项和账号准备详见[前置条件与依赖](README.desktop.md#前置条件与依赖)。
 
-也可以用 [curl 安装脚本](README.desktop.md#curl-安装)：先安装 `curl` 和 GitHub CLI（`gh`），并登录具有此私有仓库访问权限的账号。脚本校验 Release 安装包后通过 `apt` 安装，默认版本为 0.1.0。
+也可以用 [curl 安装脚本](README.desktop.md#curl-安装)：先安装 `curl` 和 GitHub CLI（`gh`），脚本校验 Release 安装包后通过 `apt` 安装，默认版本为 0.1.0。
 
-1. 登录有权限的 GitHub 账号，从 [v0.1.0 Release](https://github.com/yuanhaorannnnnn/MediaDesk/releases/tag/v0.1.0) 下载 `mediadesk_0.1.0_all.deb` 和 `SHA256SUMS` 到同一目录。
+1. 从 [v0.1.0 Release](https://github.com/yuanhaorannnnnn/MediaDesk/releases/tag/v0.1.0) 下载 `mediadesk_0.1.0_all.deb` 和 `SHA256SUMS` 到同一目录。
 2. 校验并安装。例如文件位于 `~/Downloads`：
 
    ```sh

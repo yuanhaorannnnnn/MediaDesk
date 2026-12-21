@@ -6,6 +6,7 @@ dpkg --validate-version "$app_version"
 build_root=$(mktemp -d "${TMPDIR:-/tmp}/mediadesk-deb.XXXXXX")
 trap 'rm -rf -- "$build_root"' EXIT HUP INT TERM
 install -d "$build_root/DEBIAN" "$build_root/usr/share/mediadesk" "$build_root/usr/bin" "$build_root/usr/share/applications" "$build_root/usr/share/icons/hicolor/scalable/apps"
+install -Dm644 "$project_root/LICENSE" "$build_root/usr/share/doc/mediadesk/copyright"
 cp -a "$project_root/mediadesk" "$build_root/usr/share/mediadesk/"
 install -m 644 "$project_root/mediadesk/assets/mediadesk.svg" "$build_root/usr/share/icons/hicolor/scalable/apps/mediadesk.svg"
 find "$build_root/usr/share/mediadesk" -type d -name __pycache__ -prune -exec rm -rf {} +
